@@ -1,0 +1,7 @@
+# Photos of children. Keep this folder on this computer until releases are confirmed.
+photos/
+# Internal review page and its screenshots of other schools' sites
+index.html
+img/
+.DS_Store
+.vercel/
