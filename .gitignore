@@ -1,4 +1,4 @@
-# Photos of children. Keep this folder on this computer until releases are confirmed.
+# Photos of children. Only the ones the site uses are published, each added with: git add -f photos/NAME
 photos/
 # Internal review page and its screenshots of other schools' sites
 index.html
